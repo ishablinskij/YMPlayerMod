@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "ymusicplayer",
+	"version": "${version}",
+	"name": "YMusicPlayer",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"_gvinder"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ymusicplayer/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ymusicplayer.YMusicPlayer"
+		],
+		"client": [
+			"ymusicplayer.client.YMusicPlayerClient"
+		]
+	},
+	"mixins": [
+		"ymusicplayer.mixins.json",
+		{
+			"config": "ymusicplayer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
